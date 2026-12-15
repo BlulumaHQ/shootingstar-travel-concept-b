@@ -11,9 +11,9 @@ import icefield from "@/assets/tour-icefield.webp";
 import banff from "@/assets/tour-banff.webp";
 import aurora from "@/assets/tour-aurora.webp";
 
-// header = 108px mobile / 148px desktop (sticky, not over the hero)
+// header (measured) = 138px phone / 192px tablet / 194px desktop (sticky, not over the hero)
 const HERO_H =
-  "h-[max(460px,min(560px,calc(100svh-228px)))] md:h-[min(70svh,640px)] lg:h-[max(540px,min(80svh,750px,calc(100svh-218px)))]";
+  "h-[max(440px,min(560px,calc(100svh-258px)))] md:h-[min(70svh,640px)] lg:h-[max(460px,min(80svh,750px,calc(100svh-258px)))]";
 
 export type HeroIntro = { eyebrow: string; h1Line1: string; h1Line2?: string; sub: string; primary: { label: string; to: string }; secondary?: { label: string; to: string } };
 
@@ -89,7 +89,7 @@ function CollageStack({ locale }: { locale: Locale }) {
 
 function Buttons({ primary, secondary }: { primary: { label: string; to: string }; secondary?: { label: string; to: string } }) {
   return (
-    <div data-hero-in className="mt-7 flex flex-wrap gap-3">
+    <div data-hero-in className="mt-4 flex flex-wrap gap-3 md:mt-7">
       <Link
         to={primary.to as never}
         className="rounded-full bg-cream px-7 py-3.5 text-[14px] tracking-wide text-ink shadow-[0_10px_30px_-10px_rgba(0,0,0,0.4)] transition hover:bg-cream/90"
@@ -110,11 +110,11 @@ function Buttons({ primary, secondary }: { primary: { label: string; to: string 
 
 function Opening({ intro, locale }: { intro: HeroIntro; locale: Locale }) {
   return (
-    <div className="mx-auto grid h-full max-w-[1240px] grid-rows-[auto_1fr] items-center gap-4 px-5 pb-14 pt-5 md:grid-cols-[1fr_1fr] md:grid-rows-1 md:gap-8 md:px-10 md:pb-8 md:pt-0">
+    <div className="mx-auto grid h-full max-w-[1240px] grid-rows-[auto_1fr] items-center gap-3 px-5 pb-[68px] pt-5 md:grid-cols-[1fr_1fr] md:grid-rows-1 md:gap-8 md:px-10 md:pb-16 md:pt-6">
       {/* compact static stack on mobile, full 3D stack from md up */}
-      <div className="relative order-1 flex h-[118px] items-center justify-center gap-3 md:hidden" aria-hidden>
+      <div className="relative order-1 flex h-[92px] items-center justify-center gap-3 md:hidden" aria-hidden>
         {CARDS.slice(0, 3).map((c) => (
-          <div key={c.src} className="w-[28%] bg-cream p-1.5 pb-4 shadow-[0_14px_30px_-12px_rgba(0,0,0,.6)]" style={{ rotate: `${c.rot}deg` }}>
+          <div key={c.src} className="w-[24%] bg-cream p-1.5 pb-4 shadow-[0_14px_30px_-12px_rgba(0,0,0,.6)]" style={{ rotate: `${c.rot}deg` }}>
             <img src={c.src} alt="" className="aspect-[4/3] w-full object-cover" />
           </div>
         ))}
@@ -124,11 +124,11 @@ function Opening({ intro, locale }: { intro: HeroIntro; locale: Locale }) {
       </div>
       <div className="order-2 self-end text-cream md:order-1 md:self-center">
         <p data-hero-in className="font-marker text-[13px] uppercase tracking-[0.3em] text-cream/90">{intro.eyebrow}</p>
-        <h1 data-hero-title className="mt-4 font-serif text-[30px] font-semibold leading-[1.1] text-cream md:text-[48px] lg:text-[58px]">
+        <h1 data-hero-title className="mt-2 font-serif md:mt-4 text-[30px] font-semibold leading-[1.1] text-cream md:text-[48px] lg:text-[clamp(44px,7svh,58px)]">
           <span className="block">{intro.h1Line1}</span>
           {intro.h1Line2 && <span className="block">{intro.h1Line2}</span>}
         </h1>
-        <p data-hero-in className="mt-5 max-w-xl text-[15.5px] leading-[1.9] text-cream/90 max-sm:line-clamp-2">{intro.sub}</p>
+        <p data-hero-in className="mt-3 max-w-xl text-[15.5px] leading-[1.9] text-cream/90 max-sm:line-clamp-2 md:mt-5">{intro.sub}</p>
         <Buttons primary={intro.primary} secondary={intro.secondary} />
       </div>
     </div>
@@ -137,10 +137,10 @@ function Opening({ intro, locale }: { intro: HeroIntro; locale: Locale }) {
 
 function PhotoCopy({ s }: { s: HeroDarkSlide }) {
   return (
-    <div className="mx-auto flex h-full max-w-[1240px] items-end px-5 pb-16 md:items-center md:px-10 md:pb-0">
+    <div className="mx-auto flex h-full max-w-[1240px] items-end px-5 pb-16 md:items-center md:px-10 md:pb-12 md:pt-6">
       <div className="max-w-2xl text-cream [text-shadow:0_2px_22px_rgba(0,0,0,0.6)]">
         <p data-hero-in className="font-marker text-[13px] uppercase tracking-[0.3em] text-cream">{s.eyebrow}</p>
-        <h2 data-hero-title className="mt-4 font-serif text-[30px] font-semibold leading-[1.08] text-cream md:text-[52px]">
+        <h2 data-hero-title className="mt-4 font-serif text-[30px] font-semibold leading-[1.08] text-cream md:text-[clamp(38px,6.5svh,52px)]">
           <span className="block">{s.h1Line1}</span>
           {s.h1Line2 && <span className="block">{s.h1Line2}</span>}
         </h2>
