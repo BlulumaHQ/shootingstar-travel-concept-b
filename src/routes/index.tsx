@@ -28,7 +28,8 @@ import {
 } from "@/components/site/DoodleIcons";
 import { StarMark, MountainMark, PinMark, CompassMark, BusMark, JourneyPath, DottedLine } from "@/components/site/BrandMarks";
 import { PlaneJourney } from "@/components/site/PlaneJourney";
-import { HeroDarkSlideshow, type HeroDarkSlide } from "@/components/site/HeroDarkSlideshow";
+import { type HeroDarkSlide } from "@/components/site/HeroDarkSlideshow";
+import { HeroCollage } from "@/components/site/HeroCollage";
 import { useHeroSlides } from "@/data/useHeroSlides";
 import { heroSlideIsAvailable, type HeroSlideRow } from "@/data/heroSlides";
 import { CredentialsSection } from "@/components/site/CredentialsSection";
@@ -504,7 +505,20 @@ export function HomePage() {
   return (
     <SiteLayout>
       {/* HERO SLIDESHOW */}
-      {heroSlides.length > 0 && <HeroDarkSlideshow slides={heroSlides} />}
+      {/* Slide 1 (designed collage) carries the page h1; slides 2+ are the published Admin slides.
+          The "intro" row is folded into slide 1 so its headline is not repeated. */}
+      <HeroCollage
+        locale={locale}
+        intro={{
+          eyebrow: HERO_COPY[locale].intro.eyebrow,
+          h1Line1: HERO_COPY[locale].intro.h1Line1,
+          h1Line2: HERO_COPY[locale].intro.h1Line2,
+          sub: HERO_COPY[locale].intro.sub,
+          primary: { label: HERO_COPY[locale].intro.primary, to: link("/tours") },
+          secondary: HERO_COPY[locale].intro.secondary ? { label: HERO_COPY[locale].intro.secondary, to: link("/about") } : undefined,
+        }}
+        slides={heroSlides.filter((s) => s.id !== "intro")}
+      />
 
       {/* TRUST / FEATURE ICONS — quieter, tighter rhythm */}
       <section className="relative bg-[oklch(0.92_0.018_82)] py-16 md:py-20">
