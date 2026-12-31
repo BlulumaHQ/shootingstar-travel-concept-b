@@ -18,7 +18,7 @@ import b6 from "@/assets/banff3/b6.webp";
 import b7 from "@/assets/banff3/b7.webp";
 import b8 from "@/assets/banff3/b8.webp";
 import lake10 from "@/assets/lake-tours/lake-010.webp";
-import lake13 from "@/assets/lake-tours/lake-013.webp";
+import lake57 from "@/assets/lake-tours/lake-057.webp";
 import lake55 from "@/assets/lake-tours/lake-055.webp";
 
 import sa1 from "@/assets/seattle/s1.webp";
@@ -58,7 +58,7 @@ export const reviews: Review[] = [
   {
     avatar: aSarah, name: "Sarah Thompson", country: "本拿比, CA", tour: "班夫一日遊", rating: 5,
     text: "在 BC 住了 12 年，竟然從沒去過班夫。這次帶來訪的媽媽參加一日遊 — 小團、不趕路，導遊知道哪個時間點光線最漂亮。媽媽到現在還一直在講。",
-    photos: [b1, b5, lake13],
+    photos: [b1, b5, lake57],
   },
   {
     avatar: aJiwon, name: "姜智元", country: "大田, KR", tour: "落磯山經典團", rating: 5,

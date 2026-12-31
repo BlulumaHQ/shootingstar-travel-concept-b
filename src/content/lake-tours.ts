@@ -68,7 +68,7 @@ export type LakeToursContent = {
 import lake009 from "@/assets/lake-tours/lake-009.webp";
 import lake010 from "@/assets/lake-tours/lake-010.webp";
 import lake011 from "@/assets/lake-tours/lake-011.webp";
-import lake013 from "@/assets/lake-tours/lake-013.webp";
+import lake057 from "@/assets/lake-tours/lake-057.webp";
 import lake014 from "@/assets/lake-tours/lake-014.webp";
 
 /** Shared hero image (re-exported so the landing page picks the same picture across locales). */
@@ -166,7 +166,7 @@ export const LAKE_TOURS_EN: LakeToursContent = {
       departure: "8:00 AM",
       highlights: "Two Jack Lake, Lake Minnewanka, Moraine Lake, Lake Louise, Emerald Lake",
       bestFor: "Collecting all the legendary lakes",
-      fallbackImg: lake013,
+      fallbackImg: lake057,
     },
     {
       letter: "D",
@@ -298,7 +298,7 @@ export const LAKE_TOURS_ZH: LakeToursContent = {
       departure: "上午 8:00",
       highlights: "Two Jack Lake、明尼旺卡湖、夢蓮湖、露易絲湖、翡翠湖",
       bestFor: "想把傳奇湖泊一次收集完",
-      fallbackImg: lake013,
+      fallbackImg: lake057,
     },
     {
       letter: "D",
@@ -430,7 +430,7 @@ export const LAKE_TOURS_KO: LakeToursContent = {
       departure: "오전 8:00",
       highlights: "투잭 호수, 미네완카 호수, 모레인 호수, 레이크 루이스, 에메랄드 호수",
       bestFor: "전설의 호수를 모두 모으고 싶을 때",
-      fallbackImg: lake013,
+      fallbackImg: lake057,
     },
     {
       letter: "D",

@@ -19,7 +19,7 @@ import b6 from "@/assets/banff3/b6.webp";
 import b7 from "@/assets/banff3/b7.webp";
 import b8 from "@/assets/banff3/b8.webp";
 import lake10 from "@/assets/lake-tours/lake-010.webp";
-import lake13 from "@/assets/lake-tours/lake-013.webp";
+import lake57 from "@/assets/lake-tours/lake-057.webp";
 import lake55 from "@/assets/lake-tours/lake-055.webp";
 
 // Seattle
@@ -64,7 +64,7 @@ export const reviews: Review[] = [
   {
     avatar: aSarah, name: "Sarah Thompson", country: "Burnaby, CA", tour: "Banff Day Tour", rating: 5,
     text: "I've lived in BC for 12 years and somehow never made it to Banff. Did the day tour with my mom who was visiting — small group, no rushing, and the guide knew exactly where to stop for the best light. Mom hasn't stopped talking about it.",
-    photos: [b1, b5, lake13],
+    photos: [b1, b5, lake57],
   },
   {
     avatar: aJiwon, name: "Jiwon Kang", country: "Daejeon, KR", tour: "Rocky Mountain Classic", rating: 5,

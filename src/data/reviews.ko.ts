@@ -18,7 +18,7 @@ import b6 from "@/assets/banff3/b6.webp";
 import b7 from "@/assets/banff3/b7.webp";
 import b8 from "@/assets/banff3/b8.webp";
 import lake10 from "@/assets/lake-tours/lake-010.webp";
-import lake13 from "@/assets/lake-tours/lake-013.webp";
+import lake57 from "@/assets/lake-tours/lake-057.webp";
 import lake55 from "@/assets/lake-tours/lake-055.webp";
 
 import sa1 from "@/assets/seattle/s1.webp";
@@ -58,7 +58,7 @@ export const reviews: Review[] = [
   {
     avatar: aSarah, name: "Sarah Thompson", country: "버나비, CA", tour: "밴프 1일 투어", rating: 5,
     text: "BC에 12년 살면서 밴프를 한 번도 못 가봤어요. 한국에서 오신 엄마랑 같이 1일 투어를 했는데 — 소규모, 안 서두르고, 가이드가 빛이 가장 좋은 시간을 정확히 알고 있더라고요. 엄마가 아직도 그 얘기만 하세요.",
-    photos: [b1, b5, lake13],
+    photos: [b1, b5, lake57],
   },
   {
     avatar: aJiwon, name: "강지원", country: "대전, KR", tour: "로키 마운틴 클래식", rating: 5,
