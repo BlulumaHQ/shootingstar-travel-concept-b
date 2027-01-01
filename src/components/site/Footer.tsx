@@ -385,14 +385,15 @@ export function Footer() {
               <span className="text-ink/25">·</span>
               <Link to={lp("/terms")} className="hover:text-primary transition">{t("footer.terms")}</Link>
               <span className="text-ink/25">·</span>
+              <span>Web Design by{" "}
               <a
                 href="https://bluluma.com/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 className="hover:text-primary transition"
               >
-                Web Design by BluLuma
-              </a>
+                Bluluma
+              </a></span>
               <span className="text-ink/20">·</span>
               <Link to="/admin" className="text-[11px] text-ink/35 hover:text-ink/60 transition">Admin</Link>
             </div>
